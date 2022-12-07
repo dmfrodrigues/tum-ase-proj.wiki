@@ -1,0 +1,114 @@
+<svg host="65bd71144e" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="462px" height="482px" viewBox="-0.5 -0.5 462 482" content="&lt;mxfile&gt;&lt;diagram id=&quot;B-NS2meRHsi6QBIiqsea&quot; name=&quot;Page-1&quot;&gt;7Zpdb+I6EIZ/DbdVEjuBXBbaPeeiK1WnWu21N3ETq06MHFNgf/0ZE6ckdgmwTekiBSGE34zjj2fGsQcmaFFs/pFkmX8XKeWTwEs3E3Q3CYJZGMOnFra1EEVRLWSSpbXk74Un9psa0TPqiqW06hgqIbhiy66YiLKkiepoREqx7po9C95tdUky6ghPCeGu+pOlKjeqH8X7C/9SluWm6VkwrS8UpDE2I6lykop1S0L3E7SQQqj6W7FZUK7nrpmXut63A1ffOiZpqU6pgLHph9o2g6MpjNUUhVS5yERJ+P1eneeq4HDRh6+0TG/1hELxFxfJSy19Y7wxkGJVplS35kGpbky3cLC/RqrESibGKggNYyIzasxw/DZb4GVUFFTJLdhIyolir937E8M7e7MzVaHvZNsyWApWqqp150ctgIHxXOwZbsZx/ciaXsse9dvDl7oHTak1lL20Q/Y+vmZmXglfmSHfZnoqbajVmhWclJresyhVw1cTSnLG0weyFSs9tZUiyUtTmudCst9gTxqccFkqE5DI61g86ZqGs6QV2Dw2WH1L+k42HcMHUikjJIJzsqzYr7f+FUCdlXOhlCg6bvRKpaKbfkdyHaQhE3TJYFNct+LZwPLyVijH3mGXamHtpxY51PSlW5CelGRl5uCDcard7EvxQheCCwl6KWqeEGyWRDjLSihy+qyr6YlisHrdGrlgaboL5GpJEmjuYWd2h/fKf2bAWhJQ/ZnvQjyHihTuMDdxAn0L5/CGOVl4N+EkhL4uoOzvy/DW5lItRAndJ2yHhwLwNdXQYYFQRJEa98lsa7934W6bsDsNJhoC5tSBuSRVtRZyRDog0uiSSGMH6VxsxjX12JqKrTU18E6EFg0ArQHfgkbSFOaiGsPwnDA8sK/6gpUVBQ7RHxWVYxwei0PfikN06uKJh6DmbknviyUXW0pHcufuSi9LbuaQu2OwbKkkH6PuOLvAPlHMLsgO+y47yuEcLEd0529cLosudAD9fSkYbLbE7RQMOrBjPy8F4+ZYfO/GQxjPgmk4iwJv2l0RPbjaelm3r/ts7tiTmAn6G5laXOthO7c9N31kp4OQnZ07km6y7D+cPsLRFbjee9m/Q7vUa3C9I418kuvhuOtKxzKXUb/9x11vegWuh95LPB94lFyD60VefBNHYehPoT00jdFlXM9axTDud72w3/7jrje7UterN+jDu17Q53rYTs6c6mxhr0eHdobgi5zNfiQP7mxuLvGRykqUjg+Ou/IjB6qT04lD/EYTuunEkhR0zCWegffQb7RfkEsM3fMxLQjjI8/heF7yJ5owuIJn+LuH5uBTnuFI7+zar+7OzvvDZzj2rQPoX3IwDoY9GENx/5eb2nz/vyV0/z8=&lt;/diagram&gt;&lt;/mxfile&gt;">
+    <defs>
+        <clipPath id="mx-clip-204-30-152-30-0">
+            <rect x="204" y="30" width="152" height="30"/>
+        </clipPath>
+        <clipPath id="mx-clip-204-60-152-30-0">
+            <rect x="204" y="60" width="152" height="30"/>
+        </clipPath>
+        <clipPath id="mx-clip-304-190-152-30-0">
+            <rect x="304" y="190" width="152" height="30"/>
+        </clipPath>
+        <clipPath id="mx-clip-104-190-152-30-0">
+            <rect x="104" y="190" width="152" height="30"/>
+        </clipPath>
+        <clipPath id="mx-clip-104-220-152-30-0">
+            <rect x="104" y="220" width="152" height="30"/>
+        </clipPath>
+    </defs>
+    <g>
+        <path d="M 280.03 90 L 280.03 120 L 180.03 120 L 180.03 151.88" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="stroke"/>
+        <path d="M 180.03 158.88 L 176.53 151.88 L 183.53 151.88 Z" fill="rgb(0, 0, 0)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="all"/>
+        <path d="M 200 30 L 200 0 L 360 0 L 360 30" fill="rgb(255, 255, 255)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="all"/>
+        <path d="M 200 30 L 200 90 L 360 90 L 360 30" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 200 30 L 360 30" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" font-weight="bold" pointer-events="none" text-anchor="middle" font-size="12px">
+            <text x="279.5" y="19.5">
+                Agent
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-204-30-152-30-0)" font-size="12px">
+            <text x="205.5" y="49.5">
+                id: String
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-204-60-152-30-0)" font-size="12px">
+            <text x="205.5" y="79.5">
+                password: String
+            </text>
+        </g>
+        <path d="M 300 190 L 300 160 L 460 160 L 460 190" fill="rgb(255, 255, 255)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 300 190 L 300 220 L 460 220 L 460 190" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 300 190 L 460 190" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" font-weight="bold" pointer-events="none" text-anchor="middle" font-size="12px">
+            <text x="379.5" y="179.5">
+                Box
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-304-190-152-30-0)" font-size="12px">
+            <text x="305.5" y="209.5">
+                address: String
+            </text>
+        </g>
+        <path d="M 0 350 L 0 320 L 160 320 L 160 350" fill="rgb(255, 255, 255)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 0 350 L 0 360 L 160 360 L 160 350" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 0 350 L 160 350" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" font-weight="bold" pointer-events="none" text-anchor="middle" font-size="12px">
+            <text x="79.5" y="339.5">
+                User
+            </text>
+        </g>
+        <path d="M 200 350 L 200 320 L 360 320 L 360 350" fill="rgb(255, 255, 255)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 200 350 L 200 360 L 360 360 L 360 350" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 200 350 L 360 350" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" font-weight="bold" pointer-events="none" text-anchor="middle" font-size="12px">
+            <text x="279.5" y="339.5">
+                Employee
+            </text>
+        </g>
+        <path d="M 100 470 L 100 440 L 260 440 L 260 470" fill="rgb(255, 255, 255)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 100 470 L 100 480 L 260 480 L 260 470" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 100 470 L 260 470" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" font-weight="bold" pointer-events="none" text-anchor="middle" font-size="12px">
+            <text x="179.5" y="459.5">
+                Dispatcher
+            </text>
+        </g>
+        <path d="M 300 470 L 300 440 L 460 440 L 460 470" fill="rgb(255, 255, 255)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 300 470 L 300 480 L 460 480 L 460 470" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 300 470 L 460 470" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" font-weight="bold" pointer-events="none" text-anchor="middle" font-size="12px">
+            <text x="379.5" y="459.5">
+                Deliverer
+            </text>
+        </g>
+        <path d="M 180.03 250 L 180.03 280 L 280.03 280 L 280.03 311.88" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 280.03 318.88 L 276.53 311.88 L 283.53 311.88 Z" fill="rgb(0, 0, 0)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 280.03 90 L 280.03 120 L 370.03 120 L 380.03 120 L 380.03 151.88" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 380.03 158.88 L 376.53 151.88 L 383.53 151.88 Z" fill="rgb(0, 0, 0)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 280.03 360 L 280.03 400 L 380.03 400 L 380.03 431.88" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 380.03 438.88 L 376.53 431.88 L 383.53 431.88 Z" fill="rgb(0, 0, 0)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 280.03 360 L 280.03 400 L 180.03 400 L 180.03 431.88" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 180.03 438.88 L 176.53 431.88 L 183.53 431.88 Z" fill="rgb(0, 0, 0)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 100 190 L 100 160 L 260 160 L 260 190" fill="rgb(255, 255, 255)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 100 190 L 100 250 L 260 250 L 260 190" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 100 190 L 260 190" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" font-weight="bold" pointer-events="none" text-anchor="middle" font-size="12px">
+            <text x="179.5" y="179.5">
+                Person
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-104-190-152-30-0)" font-size="12px">
+            <text x="105.5" y="209.5">
+                name: String
+            </text>
+        </g>
+        <g fill="rgb(0, 0, 0)" font-family="Helvetica" pointer-events="none" clip-path="url(#mx-clip-104-220-152-30-0)" font-size="12px">
+            <text x="105.5" y="239.5">
+                email: String
+            </text>
+        </g>
+        <path d="M 180.03 250 L 180.03 280 L 80.03 280 L 80.03 311.88" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 80.03 318.88 L 76.53 311.88 L 83.53 311.88 Z" fill="rgb(0, 0, 0)" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="none"/>
+    </g>
+</svg>
